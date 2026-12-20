@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teklif Al | Nova 06 Sigorta</title>
+    <meta name="description" content="Nova 06 Sigorta'dan ücretsiz teklif alın. Kasko, trafik, konut, DASK, sağlık sigortası. Polatlı, Ankara.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/logo.png" type="image/png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top scrolled">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img src="img/logo.png" alt="Nova 06 Sigorta" class="navbar-brand-logo">
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-lg-center gap-1">
+                <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+                <li class="nav-item"><a class="nav-link" href="hizmetlerimiz.html">Hizmetlerimiz</a></li>
+                <li class="nav-item"><a class="nav-link" href="hakkimizda.html">Hakkımızda</a></li>
+                <li class="nav-item"><a class="nav-link" href="sss.html">SSS</a></li>
+                <li class="nav-item"><a class="nav-link" href="iletisim.html">İletişim</a></li>
+
+                <li class="nav-item ms-lg-2"><a class="nav-link nav-cta active" href="teklif-al.html"><i class="fa-solid fa-file-invoice me-1"></i> Teklif Al</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- SAYFA BAŞLIĞI -->
+<div class="page-header">
+    <h1>Ücretsiz Teklif Al</h1>
+    <p>Size özel en uygun teklifi hazırlayalım.</p>
+    <div class="breadcrumb-custom">
+        <a href="index.html">Ana Sayfa</a>
+        <span>/</span>
+        <span style="color: rgba(255,255,255,0.8);">Teklif Al</span>
+    </div>
+</div>
+
+<!-- FORM -->
+<section class="form-section section-padding">
+    <div class="container">
+        <div class="row g-4 justify-content-center">
+            <div class="col-lg-7 reveal">
+                <div class="form-wrapper">
+                    <h3 class="fw-bold mb-2" style="color: var(--dark);">Teklif Formu</h3>
+                    <p class="text-muted mb-4">Bilgilerinizi doldurun, size en kısa sürede dönelim.</p>
+                    <form id="teklifForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="formAd">Ad Soyad *</label>
+                                <input type="text" class="form-control" id="formAd" placeholder="Adınız Soyadınız" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="formTelefon">Telefon *</label>
+                                <input type="tel" class="form-control" id="formTelefon" placeholder="05xx xxx xx xx" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="formEmail">E-posta</label>
+                                <input type="email" class="form-control" id="formEmail" placeholder="ornek@email.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="formTur">Sigorta Türü *</label>
+                                <select class="form-select" id="formTur" required>
+                                    <option value="" selected disabled>Seçiniz...</option>
+                                    <option value="Kasko">Kasko Sigortası</option>
+                                    <option value="Trafik">Trafik Sigortası</option>
+                                    <option value="Konut">Konut Sigortası</option>
+                                    <option value="DASK">DASK Sigortası</option>
+                                    <option value="Sağlık">Sağlık Sigortası</option>
+                                    <option value="İşyeri">İşyeri Sigortası</option>
+                                    <option value="Ferdi Kaza">Ferdi Kaza Sigortası</option>
+                                    <option value="Nakliyat">Nakliyat Sigortası</option>
+                                    <option value="Diğer">Diğer</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="formMesaj">Ek Bilgi / Not</label>
+                                <textarea class="form-control" id="formMesaj" rows="4" placeholder="İhtiyaçlarınız veya sorularınız varsa yazabilirsiniz..."></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn-accent w-100" style="justify-content: center; padding: 16px; font-size: 1.05rem; border-radius: 14px;">
+                                    <i class="fa-solid fa-paper-plane"></i> Teklif Talebini Gönder
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="col-lg-5 reveal">
+                <div class="form-info-card">
+                    <h4 class="fw-bold mb-4">Neden Bize Ulaşmalısınız?</h4>
+                    <div class="form-info-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <h6>Hızlı Dönüş</h6>
+                            <p>Teklif taleplerinize en geç 1 saat içinde dönüş yapıyoruz.</p>
+                        </div>
+                    </div>
+                    <div class="form-info-item">
+                        <i class="fa-solid fa-coins"></i>
+                        <div>
+                            <h6>En Uygun Fiyat</h6>
+                            <p>10+ sigorta şirketini karşılaştırarak en avantajlı teklifi sunuyoruz.</p>
+                        </div>
+                    </div>
+                    <div class="form-info-item">
+                        <i class="fa-solid fa-handshake"></i>
+                        <div>
+                            <h6>Ücretsiz Danışmanlık</h6>
+                            <p>İhtiyacınızı birlikte analiz eder, size en uygun poliçeyi öneririz.</p>
+                        </div>
+                    </div>
+                    <div class="form-info-item">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div>
+                            <h6>Güvenli Bilgi</h6>
+                            <p>Bilgileriniz güvenle saklanır, üçüncü kişilerle paylaşılmaz.</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.15);">
+                        <p style="font-size: 0.85rem; opacity: 0.7; margin-bottom: 12px;">Doğrudan ulaşmak isterseniz:</p>
+                        <a href="tel:+905058213714" style="color: white; font-weight: 600; display: flex; align-items: center; gap: 10px; margin-bottom: 8px;">
+                            <i class="fa-solid fa-phone"></i> 0(505) 821 37 14
+                        </a>
+                        <a href="https://wa.me/905058213714" target="_blank" style="color: #25d366; font-weight: 600; display: flex; align-items: center; gap: 10px;">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp ile Yazın
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand">
+                    <img src="img/logo.png" alt="Nova 06 Sigorta">
+                    <span>Nova 06 Sigorta</span>
+                </div>
+                <p>Güvenilir sigorta çözümleri ile yanınızdayız. Hayatınızı ve varlıklarınızı koruma altına almak için doğru adrestesiniz.</p>
+            </div>
+            <div class="col-lg-2 col-md-4">
+                <h5>Hızlı Erişim</h5>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Ana Sayfa</a></li>
+                    <li><a href="hizmetlerimiz.html"><i class="fa-solid fa-chevron-right"></i> Hizmetlerimiz</a></li>
+                    <li><a href="hakkimizda.html"><i class="fa-solid fa-chevron-right"></i> Hakkımızda</a></li>
+                    <li><a href="iletisim.html"><i class="fa-solid fa-chevron-right"></i> İletişim</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-4">
+                <h5>Hizmetlerimiz</h5>
+                <ul class="footer-links">
+                    <li><a href="hizmetlerimiz.html#kasko"><i class="fa-solid fa-chevron-right"></i> Kasko Sigortası</a></li>
+                    <li><a href="hizmetlerimiz.html#trafik"><i class="fa-solid fa-chevron-right"></i> Trafik Sigortası</a></li>
+                    <li><a href="hizmetlerimiz.html#konut"><i class="fa-solid fa-chevron-right"></i> Konut Sigortası</a></li>
+                    <li><a href="hizmetlerimiz.html#saglik"><i class="fa-solid fa-chevron-right"></i> Sağlık Sigortası</a></li>
+                    <li><a href="hizmetlerimiz.html#dask"><i class="fa-solid fa-chevron-right"></i> DASK</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-4">
+                <h5>İletişim</h5>
+                <ul class="footer-links">
+                    <li><a href="tel:+905058213714"><i class="fa-solid fa-phone"></i> 0(505) 821 37 14</a></li>
+                    <li><a href="mailto:novasigorta2018@gmail.com"><i class="fa-solid fa-envelope"></i> novasigorta2018@gmail.com</a></li>
+                    <li><a href="iletisim.html"><i class="fa-solid fa-location-dot"></i> Polatlı, Ankara</a></li>
+                    <li><a href="#"><i class="fa-solid fa-clock"></i> Pzt-Cmt: 08:30 - 18:00</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nova 06 Sigorta Aracılık Hizmetleri. Tüm hakları saklıdır.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/905058213714" target="_blank" class="whatsapp-float" title="WhatsApp ile iletişime geçin">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
